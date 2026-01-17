@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*_broken.js
+*_temp.js
+
+# Logs
+*.log
+npm-debug.log*
+
+# Agent files (development only)
+.agent/
+
+# Build artifacts
+dist/
+build/
